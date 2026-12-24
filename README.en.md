@@ -13,5 +13,6 @@ Eight distinct palettes built on NextTodo's Glass theme, for anyone who likes fr
 ## Settings
 
 - **Palette**: eight choices, Neon Cyan by default. Each defines both light and dark colours.
+- **Pure B&W**: a switch that overrides all colours with pure black and white (white in light mode, black in dark mode, including warnings and errors). Turn it off to return to the palette above.
 
 Theme options are stored on this device and remembered when you switch themes and back.
