@@ -11,7 +11,7 @@
     "name": "Oahgnoh",
     "url": "https://github.com/Oahgnoh"
   },
-  "version": "1.7.0",
+  "version": "1.8.0",
   "api": "1.3",
   "categories": [
     "theme"
@@ -113,10 +113,10 @@
                 "on-primary-container": "#18302C"
               },
               "dark": {
-                "background-1": "#3A0E44",
-                "background-2": "#06243A",
-                "background-3": "#2A0A3E",
-                "background-4": "#041A2D",
+                "background-1": "#042A2B",
+                "background-2": "#063239",
+                "background-3": "#032026",
+                "background-4": "#05262E",
                 "surface": "#0F1C1A",
                 "surface-low": "#132220",
                 "surface-container": "#192A27",
