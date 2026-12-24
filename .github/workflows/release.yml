@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Checkout leaves the tag without its message.
+      - run: git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -29,6 +31,7 @@ jobs:
       - name: Release
         run: |
           cp "PrismCollection-${GITHUB_REF_NAME#v}.zip" plugin.zip
-          gh release create "$GITHUB_REF_NAME" "PrismCollection-${GITHUB_REF_NAME#v}.zip" plugin.zip --verify-tag --notes-from-tag
+          git tag -l --format='%(contents)' "$GITHUB_REF_NAME" > notes.md
+          gh release create "$GITHUB_REF_NAME" "PrismCollection-${GITHUB_REF_NAME#v}.zip" plugin.zip --verify-tag --notes-file notes.md
         env:
           GH_TOKEN: ${{ github.token }}
